@@ -1,10 +1,3 @@
-![WhatsApp Image 2026-04-14 at 5 01 02 PM](https://github.com/user-attachments/assets/02ee920e-d8b1-4dae-80bd-f7d47083183b)
-//ARDUINO OBSTACLE AVOIDING CAR//
-//  Before uploading the code you have to install the necessary library//
-//AFMotor  Library https://learn.adafruit.com/adafruit-motor-shield/library-install //
-//NewPing  Library https://github.com/livetronic/Arduino-NewPing// 
-//Servo Library https://github.com/arduino-libraries/Servo.git  //
-// To Install the libraries go to sketch >> Include Library >> Add .ZIP File  >> Select the Downloaded ZIP files From the Above links //
 
 
 #include <AFMotor.h>  
